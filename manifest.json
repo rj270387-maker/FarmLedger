@@ -1,0 +1,9 @@
+{"Name": "Farm Ledger",
+        "Author": "RJohnDev",
+            "Version": "0.1.0",
+                "Description" : "Tracks active and ready machines across all farm locations.",
+                "UniqueID": "ВашНик.FarmLedger",
+            "EntryDll": "FarmLedger.dll",
+        "MinimumApiVersion": "4.0.0",
+    "UpdateKeys": []
+}

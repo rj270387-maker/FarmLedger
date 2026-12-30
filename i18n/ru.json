@@ -1,0 +1,12 @@
+{
+    "hud.summary": "Готово: {{ready}} ({{readyGold}}G) | В работе: {{working}} ({{workingGold}}G)",
+    "menu.title": "Журнал производства",
+    "menu.empty": "Активных или готовых машин не найдено.",
+    "menu.row": "{{location}}: Готово {{ready}} ({{readyGold}}G) | В работе {{working}} ({{workingGold}}G)",
+    "menu.total": "Итого: Готово {{ready}} ({{readyGold}}G) | В работе {{working}} ({{workingGold}}G)",
+    "location.Cellar": "Подвал",
+    "location.Farm": "Ферма",
+    "location.Greenhouse": "Теплица",
+    "location.IslandWest": "Имбирный остров (Запад)",
+    "location.IslandFarmHouse": "Дом на острове"
+}

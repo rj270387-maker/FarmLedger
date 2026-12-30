@@ -1,0 +1,13 @@
+{
+    "hud.summary": "Ready: {{ready}} ({{readyGold}}G) | Working: {{working}} ({{workingGold}}G)",
+    "menu.title": "Farm Ledger",
+    "menu.empty": "No active or ready machines found.",
+    "menu.row": "{{location}}: Ready {{ready}} ({{readyGold}}G) | Working {{working}} ({{workingGold}}G)",
+    "menu.total": "Total: Ready {{ready}} ({{readyGold}}G) | Working {{working}} ({{workingGold}}G)",
+    "location.Cellar": "Cellar",
+    "location.Farm": "Farm",
+    "location.Greenhouse": "Greenhouse",
+    "location.IslandWest": "Ginger Island (West)",
+    "location.IslandFarmHouse": "Island Farmhouse"
+
+}
