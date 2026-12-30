@@ -23,10 +23,11 @@ Installation
 Configuration
 
 Run the game once with the mod installed to generate config.json inside Mods/FarmLedger/:
-json
+```json
 {
   "OpenSummaryKey": "F6"
-}
+```
+
 • OpenSummaryKey: The key used to open the Farm Ledger window (default: F6). See the SMAPI key bindings list for valid key names.
 
 License
@@ -60,10 +61,10 @@ Farm Ledger («Журнал производства») — лёгкий и не
 Настройка
 
 Запустите игру один раз с установленным модом, чтобы в папке Mods/FarmLedger/ автоматически создался файл config.json:
-json
+```json
 {
   "OpenSummaryKey": "F6"
-}
+```
 • OpenSummaryKey: Клавиша для открытия окна журнала (по умолчанию F6). Список доступных названий клавиш можно посмотреть в документации SMAPI.
 
 Лицензия
