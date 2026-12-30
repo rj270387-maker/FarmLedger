@@ -24,7 +24,6 @@ Configuration
 
 Run the game once with the mod installed to generate config.json inside Mods/FarmLedger/:
 ```json
-{
   "OpenSummaryKey": "F6"
 ```
 
@@ -62,7 +61,6 @@ Farm Ledger («Журнал производства») — лёгкий и не
 
 Запустите игру один раз с установленным модом, чтобы в папке Mods/FarmLedger/ автоматически создался файл config.json:
 ```json
-{
   "OpenSummaryKey": "F6"
 ```
 
