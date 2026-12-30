@@ -5,5 +5,5 @@
                 "UniqueID": "ВашНик.FarmLedger",
             "EntryDll": "FarmLedger.dll",
         "MinimumApiVersion": "4.0.0",
-    "UpdateKeys": []
+    "UpdateKeys": ["Nexus:58155"]
 }
