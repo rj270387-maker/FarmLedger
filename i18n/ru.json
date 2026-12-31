@@ -8,5 +8,7 @@
     "location.Farm": "Ферма",
     "location.Greenhouse": "Теплица",
     "location.IslandWest": "Имбирный остров (Запад)",
-    "location.IslandFarmHouse": "Дом на острове"
+    "location.IslandFarmHouse": "Дом на острове",
+    "config.hotkey.name": "Клавиша открытия журнала",
+    "config.hotkey.tooltip": "Клавиша, по нажатию которой открывается окно сводки производства."
 }

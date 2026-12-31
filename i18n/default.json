@@ -8,6 +8,7 @@
     "location.Farm": "Farm",
     "location.Greenhouse": "Greenhouse",
     "location.IslandWest": "Ginger Island (West)",
-    "location.IslandFarmHouse": "Island Farmhouse"
-
+    "location.IslandFarmHouse": "Island Farmhouse",
+    "config.hotkey.name": "Open Ledger Key",
+    "config.hotkey.tooltip": "The key used to open the Farm Ledger production summary window."
 }
